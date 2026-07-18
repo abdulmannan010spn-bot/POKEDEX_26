@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+html {
+  overflow-y: scroll; /* always reserve scrollbar space so width never changes */
+}
