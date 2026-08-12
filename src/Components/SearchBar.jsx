@@ -1,13 +1,27 @@
+import { Search } from "lucide-react";
 
-import {Search} from 'lucide-react'
 const SearchBar = () => {
   return (
-    <div>
-
-            <div className="bg-white h-12 w-xl mt-6 rounded-4xl flex justify-between items-center p-8 border-2 border-gray-500">
+    <div className="w-full flex justify-center px-4">
+      <div
+        className="
+          bg-white w-full max-w-xl mt-6 rounded-full
+          flex items-center gap-2 sm:gap-3
+          px-3 py-2 sm:px-5 sm:py-2.5
+          border-2 border-gray-500
+        "
+      >
         <select
           id="custom-select"
-          className="font-medium outline-none rounded-xl px-4 py-1.5 text-gray-700 cursor-pointer transition-colors duration-200 focus:bg-white"
+          className="
+            font-medium outline-none rounded-xl
+            px-2 py-1.5 sm:px-4
+            text-sm sm:text-base
+            text-gray-700 cursor-pointer
+            transition-colors duration-200 focus:bg-white
+            max-w-26 sm:max-w-none
+            shrink-0
+          "
         >
           <option value="all">All</option>
           <option value="normal">Normal</option>
@@ -30,17 +44,27 @@ const SearchBar = () => {
           <option value="fairy">Fairy</option>
         </select>
 
+        <div className="w-px self-stretch bg-gray-300 shrink-0" />
+
         <input
-          className="font-medium p-2 outline-none focus:outline-none text-gray-700"
+          className="
+            font-medium outline-none focus:outline-none
+            text-gray-700 text-sm sm:text-base
+            flex-1 min-w-0 py-1.5
+          "
           type="text"
-          placeholder="Your Pokemon ?"
+          placeholder="Your Pokemon?"
         />
 
-        <button className="hover:scale-105 transition-transform duration-200">
-          <Search size={20} color='black' />
+        <button
+          className="hover:scale-105 transition-transform duration-200 shrink-0"
+          aria-label="Search"
+        >
+          <Search size={20} color="black" />
         </button>
       </div>
     </div>
-  )
-}
-export default SearchBar
+  );
+};
+
+export default SearchBar;
