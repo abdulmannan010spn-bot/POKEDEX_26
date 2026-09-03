@@ -151,7 +151,7 @@ const DetailsPage = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 lg:grid-rows-4 gap-4 h-auto lg:h-147">
           <div className="flex flex-col md:flex-row items-center justify-center relative lg:row-span-3 lg:col-span-2">
             <img
-              className="hidden lg:block h-20 animate-spin absolute lg:relative lg:bottom-12 lg:right-6"
+              className="hidden lg:block h-20 animate-spin absolute lg:relative lg:bottom-55 lg:right-6"
               src={pokeball}
               alt=""
             />
